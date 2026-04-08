@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seidu | Portfolio</title>
+    <meta name="description"
+        content="Minimal portfolio landing page with a clean fixed navigation and responsive layout.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="home">
+    <header class="site-header">
+        <nav class="navbar" aria-label="Primary navigation">
+            <a class="brand" href="index.html" aria-label="Seidu home page">
+                <span class="brand-mark">ST</span>
+                <span class="brand-text">STARVELVERT</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"
+                aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-panel" id="site-menu">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="pages/about.html">About</a>
+                <a class="nav-link" href="pages/skills.html">Skills</a>
+                <a class="nav-link" href="pages/potfolio.html">Projects</a>
+                <a class="nav-link nav-cta" href="pages/contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-layout">
+                <div class="hero-copy reveal-up">
+                    <p class="eyebrow">Web/Graphic Design and software Deveelopment</p>
+                    <h2>STARVELVERT GHANA</h2>
+                    <p class="hero-text">A web and software designer plans clear user flows, shapes polished interfaces,
+                        and turns ideas into digital products that feel intuitive across screens.</p>
+                    <div class="hero-actions">
+                        <a class="primary-button" href="pages/contact.html">Get Intouch</a>
+                        <a class="secondary-button" href="potfolio.html" download>Download CV</a>
+                    </div>
+                </div>
+
+                <div class="hero-media reveal-up reveal-delay">
+                    <img class="hero-image" src="images/working.jpg"
+                        alt="Designer workspace with color swatches and tablet">
+                </div>
+            </div>
+        </section>
+
+        <section class="skills-section">
+            <div class="skills-shell reveal-up">
+                <div class="skills-intro">
+                    <p class="skills-label">Skills</p>
+                    <p class="skills-note">Core competencies grouped into design thinking, daily tools, and the people
+                        skills that keep projects moving.</p>
+                </div>
+
+                <div class="skills-groups">
+                    <div class="skills-group">
+                        <p class="skills-group-label">Graphic Design</p>
+                        <div class="skills-tags">
+                            <div class="skill-tag skill-tag-featured">
+                                <span class="skill-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="presentation">
+                                        <path d="M12 4 4 8l8 4 8-4-8-4Z" />
+                                        <path d="M4 12l8 4 8-4" />
+                                        <path d="M4 16l8 4 8-4" />
+                                    </svg>
+                                </span>
+                                <span class="skill-name">Flyers</span>
+                            </div>
+                            <div class="skill-tag">
+                                <span class="skill-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="presentation">
+                                        <rect x="4" y="5" width="16" height="14" rx="3" />
+                                        <path d="M8 9h8" />
+                                        <path d="M8 13h5" />
+                                    </svg>
+                                </span>
+                                <span class="skill-name">Banners</span>
+                            </div>
+                            <div class="skill-tag">
+                                <span class="skill-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="presentation">
+                                        <circle cx="8" cy="8" r="3" />
+                                        <circle cx="16" cy="16" r="3" />
+                                        <path d="M10.5 10.5 13.5 13.5" />
+                                        <path d="M13 7h5v5" />
+                                    </svg>
+                                </span>
+                                <span class="skill-name">Poster</span>
+                            </div>
+                            <div class="skill-tag">
+                                <span class="skill-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="presentation">
+                                        <path d="M5 7h14" />
+                                        <path d="M5 12h14" />
+                                        <path d="M5 17h9" />
+                                    </svg>
+                                </span>
+                                <span class="skill-name">UI Design</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-group">
+                        <p class="skills-group-label">Web Design</p>
+                        <div class="skills-tags">
+                            <div class="skill-tag">
+                                <span class="skill-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="presentation">
+                                        <path d="M12 4v16" />
+                                        <path d="M4 12h16" />
+                                        <circle cx="12" cy="12" r="8" />
+                                    </svg>
+                                </span>
+                                <span class="skill-name">PHP/MYSQL</span>
+                            </div>
+                            <div class="skill-tag">
+                                <span class="skill-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="presentation">
+                                        <path d="M7 5h10v14H7z" />
+                                        <path d="M10 9h4" />
+                                        <path d="M10 13h4" />
+                                    </svg>
+                                </span>
+                                <span class="skill-name">Python</span>
+                            </div>
+                            <div class="skill-tag">
+                                <span class="skill-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="presentation">
+                                        <path d="M6 6h12v12H6z" />
+                                        <path d="m9 15 2-6 2 6 2-4" />
+                                    </svg>
+                                </span>
+                                <span class="skill-name">HTML/CSS</span>
+                            </div>
+                            <div class="skill-tag">
+                                <span class="skill-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="presentation">
+                                        <path d="M6 7h12" />
+                                        <path d="M6 12h12" />
+                                        <path d="M6 17h8" />
+                                    </svg>
+                                </span>
+                                <span class="skill-name">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-group">
+                        <p class="skills-group-label">Software development</p>
+                        <div class="skills-tags">
+                            <div class="skill-tag">
+                                <span class="skill-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="presentation">
+                                        <path d="M5 12h14" />
+                                        <path d="M12 5v14" />
+                                    </svg>
+                                </span>
+                                <span class="skill-name">Web applications</span>
+                            </div>
+                            <div class="skill-tag">
+                                <span class="skill-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="presentation">
+                                        <path d="M4 17h16" />
+                                        <path d="M7 14 11 10l3 3 6-6" />
+                                    </svg>
+                                </span>
+                                <span class="skill-name">Desktop applications</span>
+                            </div>
+                            <div class="skill-tag">
+                                <span class="skill-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="presentation">
+                                        <path d="M6 8h12" />
+                                        <path d="M6 12h12" />
+                                        <path d="M6 16h7" />
+                                    </svg>
+                                </span>
+                                <span class="skill-name">AI Automation</span>
+                            </div>
+                            <div class="skill-tag">
+                                <span class="skill-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="presentation">
+                                        <path d="M12 3v18" />
+                                        <path
+                                            d="M8 7c0-1.7 1.8-3 4-3s4 1.3 4 3-1.8 3-4 3-4 1.3-4 3 1.8 3 4 3 4-1.3 4-3" />
+                                    </svg>
+                                </span>
+                                <span class="skill-name">Vibe Coding</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="experience-section">
+            <div class="experience-shell reveal-up">
+                <div class="experience-header">
+                    <p class="experience-label">Experience</p>
+                    <h2 class="experience-title">Selected experience</h2>
+                </div>
+
+                <div class="experience-timeline">
+                    <article class="experience-item experience-item-left">
+                        <div class="experience-card">
+                            <div class="experience-card-top">
+                                <div>
+                                    <h3 class="experience-role">Product Designer</h3>
+                                    <p class="experience-company">Nova Studio, Accra</p>
+                                </div>
+                                <p class="experience-date">2023 - Present</p>
+                            </div>
+                            <ul class="experience-points">
+                                <li>Lead interface design for web products with a focus on clarity, consistency, and
+                                    usability.</li>
+                                <li>Translate client goals into wireframes, prototypes, and polished design systems for
+                                    delivery teams.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="experience-item experience-item-right">
+                        <div class="experience-card">
+                            <div class="experience-card-top">
+                                <div>
+                                    <h3 class="experience-role">UI/UX Designer</h3>
+                                    <p class="experience-company">Pixel Harbor, Kumasi</p>
+                                </div>
+                                <p class="experience-date">2021 - 2023</p>
+                            </div>
+                            <ul class="experience-points">
+                                <li>Designed landing pages, mobile flows, and dashboard interfaces for startup and
+                                    agency clients.</li>
+                                <li>Worked closely with developers to refine interaction patterns and improve handoff
+                                    quality.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="experience-item experience-item-left">
+                        <div class="experience-card">
+                            <div class="experience-card-top">
+                                <div>
+                                    <h3 class="experience-role">Freelance Web Designer</h3>
+                                    <p class="experience-company">Independent, Remote</p>
+                                </div>
+                                <p class="experience-date">2019 - 2021</p>
+                            </div>
+                            <ul class="experience-points">
+                                <li>Created portfolio sites, brand landing pages, and small business websites with
+                                    responsive layouts.</li>
+                                <li>Guided clients through content structure, visual direction, and improved user
+                                    journey decisions.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="experience-item experience-item-right">
+                        <div class="experience-card">
+                            <div class="experience-card-top">
+                                <div>
+                                    <h3 class="experience-role">Design Intern</h3>
+                                    <p class="experience-company">Cedar Labs, Accra</p>
+                                </div>
+                                <p class="experience-date">2018 - 2019</p>
+                            </div>
+                            <ul class="experience-points">
+                                <li>Supported senior designers with research, layout updates, and early-stage interface
+                                    concepts.</li>
+                                <li>Prepared visual assets and presentation materials for client reviews and internal
+                                    design critiques.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-section">
+            <div class="projects-shell reveal-up">
+                <div class="projects-header">
+                    <p class="projects-label">Projects</p>
+                    <h2 class="projects-title">Selected work</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <img class="project-thumb" src="images/working.jpg"
+                            alt="Project thumbnail for a dashboard interface case study">
+                        <div class="project-body">
+                            <h3 class="project-name">Insight Dashboard</h3>
+                            <p class="project-summary">A cleaner analytics interface built to help teams read product
+                                metrics faster.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">UI Design</span>
+                                <span class="project-tag">Dashboard</span>
+                                <span class="project-tag">Research</span>
+                            </div>
+                            <a class="project-link" href="pages/potfolio.html">View case study <span
+                                    aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img class="project-thumb" src="images/working.jpg"
+                            alt="Project thumbnail for a mobile commerce experience">
+                        <div class="project-body">
+                            <h3 class="project-name">Commerce Flow</h3>
+                            <p class="project-summary">A mobile-first shopping journey focused on faster decisions and
+                                fewer drop-offs.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">UX Flow</span>
+                                <span class="project-tag">Mobile UI</span>
+                                <span class="project-tag">Prototype</span>
+                            </div>
+                            <a class="project-link" href="pages/potfolio.html">View case study <span
+                                    aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img class="project-thumb" src="images/working.jpg"
+                            alt="Project thumbnail for a visual identity and website refresh">
+                        <div class="project-body">
+                            <h3 class="project-name">Brand Refresh</h3>
+                            <p class="project-summary">A modern visual system and landing experience for a growing
+                                digital brand.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Branding</span>
+                                <span class="project-tag">Web Design</span>
+                            </div>
+                            <a class="project-link" href="pages/potfolio.html">View case study <span
+                                    aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img class="project-thumb" src="images/working.jpg"
+                            alt="Project thumbnail for a service booking platform">
+                        <div class="project-body">
+                            <h3 class="project-name">Service Booking</h3>
+                            <p class="project-summary">A responsive booking platform designed to simplify scheduling and
+                                client onboarding.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Product Design</span>
+                                <span class="project-tag">Responsive UI</span>
+                                <span class="project-tag">System Design</span>
+                            </div>
+                            <a class="project-link" href="pages/potfolio.html">View case study <span
+                                    aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials-section">
+            <div class="testimonials-shell reveal-up">
+                <div class="testimonials-header">
+                    <p class="testimonials-label">Testimonials</p>
+                    <h2 class="testimonials-title">What people say</h2>
+                </div>
+
+                <div class="testimonials-grid">
+                    <article class="testimonial-card">
+                        <p class="testimonial-mark">“</p>
+                        <p class="testimonial-quote">Working with STARVELVERT brought immediate clarity to our product
+                            direction. The interface felt more intuitive, more polished, and much easier for our users
+                            to trust from the first click.</p>
+                        <div class="testimonial-person">
+                            <img class="testimonial-avatar" src="images/working.jpg"
+                                alt="Portrait avatar for testimonial from Ama Mensah">
+                            <div class="testimonial-meta">
+                                <p class="testimonial-name">Ama Mensah</p>
+                                <p class="testimonial-role">Product Lead, Nova Studio</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <p class="testimonial-mark">“</p>
+                        <p class="testimonial-quote">There is a calm confidence in the way STARVELVERT designs. Every
+                            screen felt intentional, and even the smallest details improved how our brand was perceived
+                            by clients.</p>
+                        <div class="testimonial-person">
+                            <img class="testimonial-avatar" src="images/working.jpg"
+                                alt="Portrait avatar for testimonial from Daniel Owusu">
+                            <div class="testimonial-meta">
+                                <p class="testimonial-name">Daniel Owusu</p>
+                                <p class="testimonial-role">Founder, Pixel Harbor</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <p class="testimonial-mark">“</p>
+                        <p class="testimonial-quote">What stood out most was the balance between creativity and
+                            usability. The final experience felt warm, modern, and genuinely aligned with what our
+                            audience needed.</p>
+                        <div class="testimonial-person">
+                            <img class="testimonial-avatar" src="images/working.jpg"
+                                alt="Portrait avatar for testimonial from Nadia Asare">
+                            <div class="testimonial-meta">
+                                <p class="testimonial-name">Nadia Asare</p>
+                                <p class="testimonial-role">Marketing Manager, Cedar Labs</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-shell">
+            <div class="footer-top">
+                <div class="footer-brand">STARVELVERT</div>
+
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="pages/about.html">About</a>
+                    <a href="pages/skills.html">Skills</a>
+                    <a href="pages/potfolio.html">Projects</a>
+                    <a href="pages/contact.html">Contact</a>
+                </nav>
+
+                <div class="footer-socials" aria-label="Footer social links">
+                    <a class="footer-social-link" href="https://www.linkedin.com" target="_blank" rel="noreferrer"
+                        aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" role="presentation">
+                            <path d="M7 9v8" />
+                            <path d="M11 17v-4.5a2.5 2.5 0 0 1 5 0V17" />
+                            <path d="M11 12v-3" />
+                            <circle cx="7" cy="6.5" r="1.2" />
+                        </svg>
+                    </a>
+                    <a class="footer-social-link" href="https://www.behance.net" target="_blank" rel="noreferrer"
+                        aria-label="Behance">
+                        <svg viewBox="0 0 24 24" role="presentation">
+                            <path d="M5 8.5h5a2.5 2.5 0 0 1 0 5H5z" />
+                            <path d="M5 13.5h5.5a2.75 2.75 0 0 1 0 5.5H5z" />
+                            <path d="M14 13h5" />
+                            <path d="M14 10.5h4.5" />
+                            <path d="M14 16.5c.4 1.2 1.4 1.8 3 1.8 1.2 0 2.1-.3 2.8-.9" />
+                        </svg>
+                    </a>
+                    <a class="footer-social-link" href="https://github.com" target="_blank" rel="noreferrer"
+                        aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" role="presentation">
+                            <path d="M9 19c-4 1.2-4-2-5.5-2.5" />
+                            <path
+                                d="M15 19v-3.1c0-1 .3-1.7.8-2.2 2.5-.3 5.2-1.2 5.2-5.5A4.3 4.3 0 0 0 20 5.2 4 4 0 0 0 19.9 2S18.8 1.7 16 3.6a12.6 12.6 0 0 0-8 0C5.2 1.7 4.1 2 4.1 2A4 4 0 0 0 4 5.2a4.3 4.3 0 0 0-1 3c0 4.2 2.7 5.2 5.2 5.5.5.5.8 1.2.8 2.2V19" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2026 STARVELVERT. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seidu | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body data-page="contact">
+    <header class="site-header">
+        <nav class="navbar" aria-label="Primary navigation">
+            <a class="brand" href="../index.html" aria-label="Seidu home page">
+                <span class="brand-mark">ST</span>
+                <span class="brand-text">STARVELVERT</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"
+                aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-panel" id="site-menu">
+                <a class="nav-link" href="../index.html">Home</a>
+                <a class="nav-link" href="about.html">About</a>
+                <a class="nav-link" href="skills.html">Skills</a>
+                <a class="nav-link" href="potfolio.html">Projects</a>
+                <a class="nav-link nav-cta" href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-layout">
+                <div class="hero-copy reveal-up">
+                    <p class="eyebrow">Web and software designer</p>
+                    <h2>STARVELVERT GHANA</h2>
+                    <p class="hero-text">A web and software designer plans clear user flows, shapes polished interfaces,
+                        and turns ideas into digital products that feel intuitive across screens.</p>
+                    <div class="hero-actions">
+                        <a class="primary-button" href="contact.html">Get Intouch</a>
+                        <a class="secondary-button" href="potfolio.html">Download CV</a>
+                    </div>
+                </div>
+
+                <div class="hero-media reveal-up reveal-delay">
+                    <img class="hero-image" src="../images/working.jpg"
+                        alt="Designer workspace with color swatches and tablet">
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-invite-section">
+            <div class="contact-invite reveal-up">
+                <p class="contact-invite-label">Contact</p>
+                <h1 class="contact-invite-title">Let's work together</h1>
+                <p class="contact-invite-text">Open to freelance projects and full-time opportunities.</p>
+
+                <div class="contact-invite-actions">
+                    <a class="contact-primary-button" href="mailto:hello@example.com">Send me an email</a>
+                    <a class="contact-ghost-button" href="https://www.linkedin.com" target="_blank"
+                        rel="noreferrer">Connect on LinkedIn</a>
+                </div>
+
+                <div class="contact-socials" aria-label="Social links">
+                    <a class="contact-social-link" href="https://www.linkedin.com" target="_blank" rel="noreferrer"
+                        aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" role="presentation">
+                            <path d="M7 9v8" />
+                            <path d="M11 17v-4.5a2.5 2.5 0 0 1 5 0V17" />
+                            <path d="M11 12v-3" />
+                            <circle cx="7" cy="6.5" r="1.2" />
+                        </svg>
+                    </a>
+                    <a class="contact-social-link" href="https://www.behance.net" target="_blank" rel="noreferrer"
+                        aria-label="Behance">
+                        <svg viewBox="0 0 24 24" role="presentation">
+                            <path d="M5 8.5h5a2.5 2.5 0 0 1 0 5H5z" />
+                            <path d="M5 13.5h5.5a2.75 2.75 0 0 1 0 5.5H5z" />
+                            <path d="M14 13h5" />
+                            <path d="M14 10.5h4.5" />
+                            <path d="M14 16.5c.4 1.2 1.4 1.8 3 1.8 1.2 0 2.1-.3 2.8-.9" />
+                        </svg>
+                    </a>
+                    <a class="contact-social-link" href="https://github.com" target="_blank" rel="noreferrer"
+                        aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" role="presentation">
+                            <path d="M9 19c-4 1.2-4-2-5.5-2.5" />
+                            <path
+                                d="M15 19v-3.1c0-1 .3-1.7.8-2.2 2.5-.3 5.2-1.2 5.2-5.5A4.3 4.3 0 0 0 20 5.2 4 4 0 0 0 19.9 2S18.8 1.7 16 3.6a12.6 12.6 0 0 0-8 0C5.2 1.7 4.1 2 4.1 2A4 4 0 0 0 4 5.2a4.3 4.3 0 0 0-1 3c0 4.2 2.7 5.2 5.2 5.5.5.5.8 1.2.8 2.2V19" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form-section">
+            <div class="contact-form-shell reveal-up">
+                <div class="contact-form-copy">
+                    <p class="contact-form-label">Send a request</p>
+                    <p class="contact-form-note">Fill in your details below and your email app will open a draft
+                        addressed directly to my inbox.</p>
+                </div>
+
+                <form class="contact-form" data-contact-form data-contact-email="hello@example.com">
+                    <label class="contact-field">
+                        <span class="contact-field-label">Name</span>
+                        <input class="contact-input" type="text" name="name" placeholder="Your name" required>
+                    </label>
+
+                    <label class="contact-field">
+                        <span class="contact-field-label">Email</span>
+                        <input class="contact-input" type="email" name="email" placeholder="you@example.com" required>
+                    </label>
+
+                    <label class="contact-field contact-field-full">
+                        <span class="contact-field-label">Message</span>
+                        <textarea class="contact-input contact-textarea" name="message" rows="6"
+                            placeholder="Tell me about your project or opportunity" required></textarea>
+                    </label>
+
+                    <div class="contact-form-actions contact-field-full">
+                        <button class="contact-submit-button" type="submit">Send Request</button>
+                        <p class="contact-form-help">This uses your default email app to send the message.</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-shell">
+            <div class="footer-top">
+                <div class="footer-brand">STARVELVERT</div>
+
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="../index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="potfolio.html">Projects</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+
+                <div class="footer-socials" aria-label="Footer social links">
+                    <a class="footer-social-link" href="https://www.linkedin.com" target="_blank" rel="noreferrer"
+                        aria-label="LinkedIn"><svg viewBox="0 0 24 24" role="presentation">
+                            <path d="M7 9v8" />
+                            <path d="M11 17v-4.5a2.5 2.5 0 0 1 5 0V17" />
+                            <path d="M11 12v-3" />
+                            <circle cx="7" cy="6.5" r="1.2" />
+                        </svg></a>
+                    <a class="footer-social-link" href="https://www.behance.net" target="_blank" rel="noreferrer"
+                        aria-label="Behance"><svg viewBox="0 0 24 24" role="presentation">
+                            <path d="M5 8.5h5a2.5 2.5 0 0 1 0 5H5z" />
+                            <path d="M5 13.5h5.5a2.75 2.75 0 0 1 0 5.5H5z" />
+                            <path d="M14 13h5" />
+                            <path d="M14 10.5h4.5" />
+                            <path d="M14 16.5c.4 1.2 1.4 1.8 3 1.8 1.2 0 2.1-.3 2.8-.9" />
+                        </svg></a>
+                    <a class="footer-social-link" href="https://github.com" target="_blank" rel="noreferrer"
+                        aria-label="GitHub"><svg viewBox="0 0 24 24" role="presentation">
+                            <path d="M9 19c-4 1.2-4-2-5.5-2.5" />
+                            <path
+                                d="M15 19v-3.1c0-1 .3-1.7.8-2.2 2.5-.3 5.2-1.2 5.2-5.5A4.3 4.3 0 0 0 20 5.2 4 4 0 0 0 19.9 2S18.8 1.7 16 3.6a12.6 12.6 0 0 0-8 0C5.2 1.7 4.1 2 4.1 2A4 4 0 0 0 4 5.2a4.3 4.3 0 0 0-1 3c0 4.2 2.7 5.2 5.2 5.5.5.5.8 1.2.8 2.2V19" />
+                        </svg></a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2026 STARVELVERT. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

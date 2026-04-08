@@ -1,0 +1,20 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1000" rx="72" fill="url(#bg)"/>
+  <circle cx="618" cy="156" r="86" fill="rgba(255,255,255,0.52)"/>
+  <circle cx="180" cy="854" r="120" fill="rgba(0,217,255,0.16)"/>
+  <rect x="110" y="136" width="580" height="728" rx="48" fill="rgba(255,255,255,0.66)" stroke="rgba(255,255,255,0.74)" stroke-width="2"/>
+  <circle cx="400" cy="390" r="136" fill="#D8F8FF"/>
+  <path d="M275 779C275 684.007 351.007 608 446 608H354C448.993 608 525 684.007 525 779V808H275V779Z" fill="#A1ECFB"/>
+  <path d="M258 808C258 695.886 348.886 605 461 605H339C451.114 605 542 695.886 542 808V828H258V808Z" fill="#6EDDF3" fill-opacity="0.74"/>
+  <path d="M320 380C320 316.487 371.487 265 435 265H365C428.513 265 480 316.487 480 380V451H320V380Z" fill="#143042" fill-opacity="0.08"/>
+  <circle cx="365" cy="374" r="18" fill="#143042" fill-opacity="0.06"/>
+  <circle cx="435" cy="374" r="18" fill="#143042" fill-opacity="0.06"/>
+  <path d="M352 440C382.353 461.514 417.647 461.514 448 440" stroke="#143042" stroke-opacity="0.12" stroke-width="14" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg" x1="92" y1="58" x2="698" y2="963" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEFBFF"/>
+      <stop offset="0.55" stop-color="#98D5F8"/>
+      <stop offset="1" stop-color="#DFF6FF"/>
+    </linearGradient>
+  </defs>
+</svg>
